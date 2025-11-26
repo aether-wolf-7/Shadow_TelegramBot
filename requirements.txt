@@ -1,4 +1,4 @@
-python-telegram-bot==20.7
+python-telegram-bot==22.5
 playwright>=1.49.0
 python-dotenv
 pyinstaller>=6.16.0
